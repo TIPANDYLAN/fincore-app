@@ -13,7 +13,7 @@ Aplicación de control patrimonial diario construida bajo **Arquitectura Hexagon
 - [Fase 1: Especificación de Requerimientos de Software (SRS v1.2)](./docs/SRS.md)
 - **Fase 2: Diseño de Arquitectura y Modelado de Datos**
   - [Paso 2.1: Diseño de Dominio, Puertos y Diagrama de Clases](./docs/architecture/domain-class-diagram.md)
-  - *Paso 2.2: Modelo Entidad-Relación (ERD), Esquema SQL PostgreSQL y Políticas RLS (Próximamente)*
+  - [Paso 2.2: Modelo Entidad-Relación (ERD), Esquema SQL PostgreSQL y Políticas RLS](./docs/architecture/database-schema-erd.md)
   - *Paso 2.3: Arquitectura Hexagonal y Diagramas de Secuencia (Próximamente)*
   - *Paso 2.4: Diagramas de Flujo y Wireframes Base (Próximamente)*
 
